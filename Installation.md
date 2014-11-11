@@ -13,4 +13,6 @@ Your GameData folder should look like this:
 	<KSP>/GameData/CRP
 	<KSP>/GameData/DangIt
 
-If you are having any problems, first try reinstalling. If that didn't fix it, please [open an issue on the tracker](https://github.com/Ippo343/DangIt/issues) and I'll see what I can do.
+If you are having any problems, try checking the [[troubleshooting|Troubleshooting]] page; if the problem persists, try reinstalling from scratch.
+
+Still didn't fix it? Please [open an issue on the tracker](https://github.com/Ippo343/DangIt/issues) and I'll see what I can do!

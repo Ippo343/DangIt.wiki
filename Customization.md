@@ -1,0 +1,44 @@
+# Customization
+
+Many of the parameters of the mod are available for you to customize. It just requires a text editor!
+
+## Reliability
+
+The Module Manager patches that define the reliability of the parts are located in the ModuleManager folder. You will find that there is a patch for every type of part (alternators, tanks, engines...). These are the parameters that define the behaviour and that you can change:
+
+- **MTBF**: see Failure rate
+- **LifeTime**: see Failure rate
+- **RepairCost**: amount of SpareParts that are needed to repair the part after a failure
+- **RepairBonus**: fraction of the age that is discounted after a repair (from 0 to 1)
+- **MaintenanceCost**: amount of SpareParts required to perform a pre-emptive maintenance
+- **MaintenanceBonus**: fraction of the age that is discounted during maintenance
+- **InspectionBonus**: duration of the inspection bonus, in seconds
+- **Silent**: if this is true, the part won't give you any notification upon failure
+- **PERKS**: perks that are needed to interact with the part (see Perks)
+
+### Support for part packs
+
+At this time there is no specific configuration file to support or other mods (or even specific stock parts, really): the same patch is applied to every matching part.
+
+If you want to write customized MM patches, you are very welcome to do so! Just use this syntax to ensure maximum compatibility:
+
+	@PART[...]:NEEDS[DangIt]:AFTER[DangIt]
+
+## Blacklist
+
+You can exclude any resource you like from the tank leaks by adding it to the blacklist located in
+
+	GameData/DangIt/PluginData/DangIt/Blacklist.cfg
+
+This already defines some resources to ignore to be compatible with other mods: if you find any that I have missed, please let me know!
+
+## Training
+
+Training is, by design, supposed to be very expensive, both in terms of funds and science.
+
+However, if it's too much (or too little) for your tastes, you can tweak the values in this file:
+
+	GameData/DangIt/PluginData/DangIt/Training.xml
+
+You can use any text editor to open the file. **Do not edit anything besides the costs**, or stuff *will* break.
+

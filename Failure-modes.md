@@ -24,4 +24,4 @@ The leak follows an exponential profile, where the rate of the leak is proportio
 
 You can shut the valves of a tank (the little green icons in the tank's context menu): this will isolate the leak and prevent it from consuming the same resource from the rest of the ship. For this reason, you may want to use several smaller tanks instead of a single big tank, to isolate the leak and save some resources.
 
-Not every resource is supposed to leak, of course: you can edit which resources are blacklisted (and will be ignored) by adding to the blacklist config file (see the page about customization).
+Not every resource is supposed to leak, of course: you can edit which resources are blacklisted. See [[Customization|Customization]].

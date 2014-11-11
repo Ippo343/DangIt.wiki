@@ -1,5 +1,3 @@
-# Overview
-
 In Kerbal Space Program, every part is absolutely reliable: this mod attempts to bring a little bit more of realism to the game, by causing parts on your ship to fail at random.
 
 The chance of failure is tied to how and how long a part has been used: old parts cannot be trusted when you are alone in space... Treat your parts well, and come home soon, if you want to come home at all.

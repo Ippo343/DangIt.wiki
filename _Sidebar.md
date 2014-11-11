@@ -1,22 +1,20 @@
 [[Home|Home]]
 
-[[Installation|Installation]]
+Getting started:
+- [[Installation|Installation]]
+- [[FAQ|FAQ]]
+- [[Do not suggest|Do-not-suggest]]
 
-[[Aging|Aging]]
+The failure model:
+- [[Aging|Aging]]
+- [[Failure rate|Failure-rate]]
+- [[Failure modes|Failure-modes]]
 
-[[Failure rate|Failure-rate]]
-
-[[Failure modes|Failure-modes]]
-
-[[Maintenance|Maintenance]]
-
-[[Perks|Perks]]
+Fixing stuff:
+- [[Maintenance|Maintenance]]
+- [[Perks|Perks]]
 
 [[Customization|Customization]]
-
-[[FAQ|FAQ]]
-
-[[Do not suggest|Do-not-suggest]]
 
 
 

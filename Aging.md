@@ -1,5 +1,3 @@
-# Aging
-
 Over time, parts on your ship will age and become less reliable as their age increases. There are two ways for a part to accumulate age.
 
 ### With time

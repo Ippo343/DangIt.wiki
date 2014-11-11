@@ -33,3 +33,5 @@ To do this, just:
 5. profit!
 
 Additionally, a smart kerbal might be able to figure out a smarter way to repair the damage, and save some spares.
+
+After a repair, a percentage of the part's age is discounted, because the broken component has been replaced by a newer one.

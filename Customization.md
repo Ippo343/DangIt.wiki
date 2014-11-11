@@ -2,19 +2,21 @@
 
 Many of the parameters of the mod are available for you to customize. It just requires a text editor!
 
+If you think you have found better values than the ones included by default, awesome! Let me know, so that I can consider them for the next update!
+
 ## Reliability
 
 The Module Manager patches that define the reliability of the parts are located in the ModuleManager folder. You will find that there is a patch for every type of part (alternators, tanks, engines...). These are the parameters that define the behaviour and that you can change:
 
-- **MTBF**: see Failure rate
-- **LifeTime**: see Failure rate
+- **MTBF**: see [[Failure rate|Failure-rate]]
+- **LifeTime**: see [[Failure rate|Failure-rate]]
 - **RepairCost**: amount of SpareParts that are needed to repair the part after a failure
 - **RepairBonus**: fraction of the age that is discounted after a repair (from 0 to 1)
 - **MaintenanceCost**: amount of SpareParts required to perform a pre-emptive maintenance
-- **MaintenanceBonus**: fraction of the age that is discounted during maintenance
-- **InspectionBonus**: duration of the inspection bonus, in seconds
+- **MaintenanceBonus**: fraction of the age that is discounted during maintenance (from 0 to 1)
+- **InspectionBonus**: duration of the inspection bonus (in seconds)
 - **Silent**: if this is true, the part won't give you any notification upon failure
-- **PERKS**: perks that are needed to interact with the part (see Perks)
+- **PERKS**: perks that are needed to interact with the part (see [[Perks|Perks]])
 
 ### Support for part packs
 
@@ -23,6 +25,8 @@ At this time there is no specific configuration file to support or other mods (o
 If you want to write customized MM patches, you are very welcome to do so! Just use this syntax to ensure maximum compatibility:
 
 	@PART[...]:NEEDS[DangIt]:AFTER[DangIt]
+
+And as always, please share :)
 
 ## Blacklist
 

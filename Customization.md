@@ -1,5 +1,3 @@
-# Customization
-
 Many of the parameters of the mod are available for you to customize. It just requires a text editor!
 
 If you think you have found better values than the ones included by default, awesome! Let me know, so that I can consider them for the next update!

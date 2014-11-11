@@ -1,5 +1,3 @@
-# Failure rate
-
 This mod models the failure chance using a simplified real life model, where each part has an instantaneous chance of failure that depends on the following parameters.
 
 Keep in mind that the failures are generated randomly: a new part has a low chance of failure, but it's not zero. Conversely, a very old part will have a higher chance, but you might still get lucky.

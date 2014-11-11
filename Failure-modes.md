@@ -1,5 +1,3 @@
-# Failure modes
-
 This page contains a quick overview of the types of failures that have been implemented so far. The plan is to make this list as varied as possible over time.
 
 | Part type | Failure effect |

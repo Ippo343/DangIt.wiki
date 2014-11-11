@@ -1,5 +1,3 @@
-# Installation
-
 **Please note that Win64 is *not* supported**.
 I won't go as far as locking the plugin on it, but it has been known to cause bugs, *specifically with this mod installed*. You will know you are having x64-specific bugs if you see any NaN value thrown around.
 

@@ -1,5 +1,3 @@
-# Do not suggest
-
 Some suggestions have been proposed many times over. This is a list of things that I have considered, and decided against: please do not suggest them again, unless you have really compelling arguments that might change my mind.
 
 1. **Repair drones**. Until the ISS gets one, this is just science fiction.

@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 If you have questions, it's possible that they have already been discussed on the forum threads.
 
 Also please check the [[Do not suggest|Do-not-suggest]] list: it's possible that your idea has already been brought up.

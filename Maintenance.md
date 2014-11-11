@@ -1,5 +1,3 @@
-# Inspections, maintenance and repairs
-
 You could just go the kerbal way and wait for a problem to happen, sure: but if you'd rather avoid surprises, you can perform preemptive maintenance and save you some trouble later.
 
 All the following activities can only be performed during EVAs, by flying to the part and activating the corresponding button.

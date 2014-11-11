@@ -1,5 +1,3 @@
-# Perks
-
 DangIt! comes with its own perk system that makes every kerbal matter more as an individual. Each kerbal can be trained as a mechanic or as an electrician (or both), and their skills define what they can do on EVA.
 
 Each failure type also requires some perks to interact with it. While every kerbal can change a lightbulb, not everyone knows how to properly inspect, maintain and repair a complex rocket engine.

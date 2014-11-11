@@ -1,6 +1,6 @@
 # Perks
 
-DangIt comes with its own perk system that makes every kerbal matter more as an individual. Each kerbal can be trained as a mechanic or as an electrician (or both), and their skills define what they can do on EVA.
+DangIt! comes with its own perk system that makes every kerbal matter more as an individual. Each kerbal can be trained as a mechanic or as an electrician (or both), and their skills define what they can do on EVA.
 
 Each failure type also requires some perks to interact with it. While every kerbal can change a lightbulb, not everyone knows how to properly inspect, maintain and repair a complex rocket engine.
 
@@ -8,9 +8,7 @@ You should watch out for the perks you will need when you are building a ship.
 
 ### Crew management window
 
-In the stock toolbar you will notice a new button: this opens the crew management window (and if you are in the space centre, the settings window).
-
-This window will show you all the kerbals in your game, applicants included, and what perks they currently have.
+In the stock toolbar you will notice a new button: pressing that button opens the crew management window (and if you are in the space centre, the settings window). This window will show you all the kerbals in your game, applicants included, and what perks they currently have.
 
 When a kerbal is hired and available you will be able to train him/her in exchange for an expense of funds and science. You cannot train a kerbal that is currently on a mission.
 

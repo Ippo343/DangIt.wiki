@@ -4,6 +4,19 @@ Each failure type also requires some perks to interact with it. While every kerb
 
 You should watch out for the perks you will need when you are building a ship.
 
+### Available perks
+
+At this moment only two types of perks are available: Electrician and Mechanic.
+Each perk also has a skill level associated to it, which can be:
+- Untrained
+- Unskilled
+- Normal
+- Skilled
+
+You can also use these by name to [[customize|Customization]] the perks that are needed to repair a part. For example:
+
+	perk = Electrician:Normal
+
 ### Crew management window
 
 In the stock toolbar you will notice a new button: pressing that button opens the crew management window (and if you are in the space centre, the settings window). This window will show you all the kerbals in your game, applicants included, and what perks they currently have.

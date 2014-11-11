@@ -15,6 +15,7 @@ Fixing stuff:
 - [[Perks|Perks]]
 
 [[Customization|Customization]]
+[[Troubleshooting|Troubleshooting]]
 
 
 

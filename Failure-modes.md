@@ -5,6 +5,8 @@ This page contains a quick overview of the types of failures that have been impl
 | Engines (excluding SRBs) | The engine shuts down, cannot be reignited.|
 | Engine gimbal	| Thrust vectoring is disabled. |
 | Engine alternator	| The engine stops producing electricity. |
+| Engine coolant line | The engine produces more heat, forcing you to throttle down |
+| Intakes | Intake does not collect IntakeAir until repaired |
 | Batteries	| Charge drained, cannot recharge. |
 | Lights	| The bulb burns out. |
 | Reaction wheels |The wheel stops producing torque. |

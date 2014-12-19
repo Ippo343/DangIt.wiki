@@ -3,9 +3,9 @@ I won't go as far as locking the plugin on it, but it has been known to cause bu
 
 ### Using CKAN
 
-The preferred method of installation is using the [CKAN](https://github.com/KSP-CKAN/CKAN/wiki) client. CKAN is an awesome package manager that can install and manage the mod in a few seconds. 
+The preferred method of installation is using the [CKAN](https://github.com/KSP-CKAN/CKAN/wiki) client. CKAN is an awesome package manager that can install and manage the mod in a few seconds. If you're using the CKAN GUI, just search for "DangIt!", or you can use the command line with `ckan.exe install DangIt`. Either way, you'll get the right version for your KSP install, along with any dependencies required.
 
-See [CKAN's user guide](https://github.com/KSP-CKAN/CKAN/wiki/User-guide) to get started in no time!
+See the [CKAN's user guide](https://github.com/KSP-CKAN/CKAN/wiki/User-guide) for more information on using the CKAN!
 
 ### Manual installation
 

@@ -2,6 +2,8 @@ If you have questions, it's possible that they have already been discussed on th
 
 Also please check the [[Do not suggest|Do-not-suggest]] list: it's possible that your idea has already been brought up.
 
+* **Dang It! is not compatible with Mission Controller 2**. This is not a question but it's still true. These two mods can't be mixed. At all. It completely breaks everything related to SpareParts, for reasons that no one has understood yet.
+
 * **Can failures occur on a ship I'm not flying?** No, at this time only active vessels are affected by this mod. This limitation is due to how KSP works: once that a ship is outside the 2.5km physics bubble, it's safe forever (unless you fly back to it again).
 
 * **Are unmanned probes affected?** Yes: the reliability is a property of the parts, and it's not affected by the presence or the lack of crew members.

@@ -6,3 +6,5 @@ For example, engines require a level 3 engineer to be repaired, maintained and i
 
     PerksRequirementName = Engineer
     PerksRequirementValue = 3
+
+Make sure you have enough skilled engineers, and keep them safe: they are invaluable for long missions!

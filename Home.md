@@ -18,7 +18,7 @@ Starting with this mod is really simple: you can start swearing at your monitor 
 	* High [[MTBF|Failure-rate#mean-time-between-failures-mtbf]] = good;
 	* High [[LifeTime|https://github.com/Ippo343/DangIt/wiki/Failure-rate#life-time]] = good;
 	* High [[temperature|https://github.com/Ippo343/DangIt/wiki/Aging#with-heat]] = very very bad;
-3. Check what [[perks|Perks]] are needed to service your craft;
+3. Check what [[skills|Skills]] are needed to service your craft;
 4. Check if you have a kerbal that is [[trained|https://github.com/Ippo343/DangIt/wiki/Perks#training]] enough for the mission;
 5. Always have a plan B;
 6. And don't forget to setup the abort action group!

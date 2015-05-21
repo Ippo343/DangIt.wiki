@@ -15,7 +15,7 @@ The Module Manager patches that define the reliability of the parts are located 
 - **InspectionBonus**: duration of the inspection bonus (in seconds)
 - **Silent**: if this is true, the part won't give you any notification upon failure
 - **Priority**: LOW, MEDIUM, or HIGH. This is used to determine how many alarms to play (based on user config)
-- **PERKS**: perks that are needed to interact with the part (see [[Perks|Perks]])
+- **Skills**: the skill level that is required to interact with a part (see [[Skills]])
 
 ### Support for part packs
 

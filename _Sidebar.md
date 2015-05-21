@@ -12,7 +12,7 @@ The failure model:
 
 Fixing stuff:
 - [[Maintenance|Maintenance]]
-- [[Perks|Perks]]
+- [[Skills|Skills]]
 
 [[Customization|Customization]]
 

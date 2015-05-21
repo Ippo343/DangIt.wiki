@@ -34,14 +34,3 @@ You can exclude any resource you like from the tank leaks by adding it to the bl
 	GameData/DangIt/PluginData/DangIt/Blacklist.cfg
 
 This already defines some resources to ignore to be compatible with other mods: if you find any that I have missed, please let me know!
-
-## Training
-
-Training is, by design, supposed to be very expensive, both in terms of funds and science.
-
-However, if it's too much (or too little) for your tastes, you can tweak the values in this file:
-
-	GameData/DangIt/PluginData/DangIt/Training.xml
-
-You can use any text editor to open the file. **Do not edit anything besides the costs**, or stuff *will* break.
-

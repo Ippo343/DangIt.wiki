@@ -15,8 +15,7 @@ If for any reason you prefer to install manually, it's very easy to do so:
 2. To install, just open the zip file you have downloaded (either from github, or from [KerbalStuff](http://www.kerbalstuff.com/mod/7)) and just merge the GameData folder with your own.
 Your GameData folder should look like this:
 
-        <KSP>/GameData/CrewFiles
-        <KSP>/GameData/CRP
+        <KSP>/GameData/CommunityResourcePack
         <KSP>/GameData/DangIt
 
 3. All done!

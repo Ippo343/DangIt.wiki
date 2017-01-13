@@ -1,5 +1,3 @@
-**Please note that Win64 is *not* supported**.
-I won't go as far as locking the plugin on it, but it has been known to cause bugs, *specifically with this mod installed*. You will know you are having x64-specific bugs if you see any NaN value thrown around.
 
 ### Using CKAN
 
@@ -12,7 +10,7 @@ See the [CKAN's user guide](https://github.com/KSP-CKAN/CKAN/wiki/User-guide) fo
 If for any reason you prefer to install manually, it's very easy to do so:
 
 1. Remove any previous version, if any.
-2. To install, just open the zip file you have downloaded (either from github, or from [KerbalStuff](http://www.kerbalstuff.com/mod/7)) and just merge the GameData folder with your own.
+2. To install, just open the zip file you have downloaded (either from github, or from [KerbalStuff](http://spacedock.info/mod/1055/)) and just merge the GameData folder with your own.
 Your GameData folder should look like this:
 
         <KSP>/GameData/CommunityResourcePack

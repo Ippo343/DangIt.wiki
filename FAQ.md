@@ -8,6 +8,8 @@ Also please check the [[Do not suggest|Do-not-suggest]] list: it's possible that
 
 * **Are unmanned probes affected?** Yes: the reliability is a property of the parts, and it's not affected by the presence or the lack of crew members.
 
-* **How do I change alarm settings?** There is a button on the SpaceCenter scene that allow you to configure number of loops to play for each priority. Set to 0 to disable for a priority, or to -1 to play until the failure is fixed.
+* **Where i can find settings?** Mod settings live in `[Esc] > Settings > Difficulty Options > Dang It!`
+
+* **How do I change alarm settings?** There are 3 sliders in mod-settings, that allow you to configure number of loops to play for each priority. Set to 0 to disable for a priority, or to -1 to play until the failure is fixed.
 
 * **How do I mute an alarm?** Right click on the part that is causing it (highlighted in red) and select Mute Alarms

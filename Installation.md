@@ -10,7 +10,7 @@ See the [CKAN's user guide](https://github.com/KSP-CKAN/CKAN/wiki/User-guide) fo
 If for any reason you prefer to install manually, it's very easy to do so:
 
 1. Remove any previous version, if any.
-2. To install, just open the zip file you have downloaded (either from github, or from [KerbalStuff](http://spacedock.info/mod/1055/)) and just merge the GameData folder with your own.
+2. To install, just open the zip file you have downloaded (either from github, or from [SpaceDock](https://spacedock.info/mod/1055) ) and just merge the GameData folder with your own.
 Your GameData folder should look like this:
 
         <KSP>/GameData/CommunityResourcePack
